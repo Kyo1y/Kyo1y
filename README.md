@@ -4,7 +4,7 @@
 </p>
 <p align="center">
   <img src="IMG_3440.JPG" width="320" alt="Badly photoshopped me with Jensen Huang at the Golden Gate" /><br/>
-  <sub>Me and Jensen at the Golden Gate </sub>
+  <sub>Me and Jensen at the Golden Gate (i swear i'm not a spy)</sub>
 </p>
 
 I build full-stack web apps and small tools that automate things I'd otherwise do by hand. Lately that's meant a lot of Next.js, TypeScript and LLM APIs.
